@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+record useful thing for FE
