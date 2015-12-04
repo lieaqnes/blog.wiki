@@ -4,7 +4,7 @@
 当页面的DOM几何属性（改变宽高）改变时，浏览器会使受到影响的树失效，然后重构渲染树，这个过程叫做**重排(reflow)**。
 当非几何属性，例如背景颜色，改变时，页面布局没有改变，只需要重新绘制，叫做**重绘（repaint）**。
 ### 重排的情况
-1. 添加或者删除**可见**DOM元素
+1. 添加或者删除**可见**DOM元素  
 display:none reflow and repaint  
 visibility: hidden repaint  
 2. 元素位置改变
