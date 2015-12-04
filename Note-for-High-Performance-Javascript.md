@@ -5,8 +5,8 @@
 当非几何属性，例如背景颜色，改变时，页面布局没有改变，只需要重新绘制，叫做**重绘（repaint）**。
 ### 重排的情况
 1. 添加或者删除**可见**DOM元素
-display:none reflow and repaint
-visibility: hidden repaint
+display:none reflow and repaint  
+visibility: hidden repaint  
 2. 元素位置改变
 3. 元素尺寸改变（M P B W H）
 4. 内容改变
