@@ -14,7 +14,7 @@ visibility: hidden repaint
 6. 浏览器尺寸改变
 
 ### 影响因素与解决方法
-1. 查询强制刷新渲染
+1. 查询强制刷新渲染  
 offsetTop/offsetLeft/offsetWidth/offsetHeight -> nearest relative  
 scrollTop ......-> 元素scroll量  
 clientTop ......-> border量，不包括padding 和margin  
