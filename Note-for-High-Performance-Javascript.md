@@ -15,8 +15,21 @@ visibility: hidden repaint
 
 ### 影响因素与解决方法
 1. 查询强制刷新渲染
-* offsetTop/offsetLeft/offsetWidth/offsetHeight -> nearest relative
-* scrollTop ......-> 元素scroll量
-* clientTop ......-> border量，不包括padding 和margin
-* getComputedStyle
+* * offsetTop/offsetLeft/offsetWidth/offsetHeight -> nearest relative
+* * scrollTop ......-> 元素scroll量
+* * clientTop ......-> border量，不包括padding 和margin
+* * getComputedStyle
+2. 最小化重排与重绘
+例如
+多次修改css 用 cssText或者修改类名而不是修改属性
+批量修改dom元素是先讲元素摘除（隐藏display:none；**新建一个脱离文件流的dom再append上去**；clone 节点，操作后replace）
+3. 缓存布局信息
+将布局信息缓存给变量，而不是一次次读取从而导致一次次强制重绘
+4. 为动画将元素提出
+将元素先定位为absolute 然后进行动画，它会重绘页面但是只是一小部分，避免了重排和整个页面重绘。最后重新定位
+5. 当图标是尽量避免:hover forIE8
+
+6. 事件托管（？）利用冒泡原理，需要考虑各个浏览器的兼容性
+
+
 
