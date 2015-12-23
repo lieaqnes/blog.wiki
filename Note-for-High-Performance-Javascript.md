@@ -34,6 +34,24 @@ getComputedStyle
 
 第四章
 ## 算法
+1. 循环
+for(){}  
+do{}while()  
+while(){}  
+for(var in ){}  
+其中for-in开销很大，尽量少用  
+减少循环中的工作量  
+倒序  
+达夫设备  
+一个针对此章节的测试
+http://blog.sina.com.cn/s/blog_8f49f0060100wwj1.html  
+基于函数的迭代  
+2. 条件表达式 if-else vs switch  
+if-else 适用于种类少的时候，种类多的时候用switch性能更好   
+对于if-else 来说先写最可能的情况，使用二分法做if-else性能比较高  
+当大量数据是，可以用查表法（类似hash？）  
+3. 递归
+
 
 
 
