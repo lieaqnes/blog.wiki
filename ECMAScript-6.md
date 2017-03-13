@@ -8,3 +8,5 @@ ES2015是指在2015年6月发布的ECMAScript6 版本。后来用ECMAscript6 泛
 http://kangax.github.io/compat-table/es6/
 结论：基本支持。
 
+## 增加特性
+### let
