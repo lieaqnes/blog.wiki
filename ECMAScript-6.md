@@ -64,8 +64,16 @@ add([1, 2]); // 3
 
 ## 字符串的扩展
 
+includes() startsWith() endsWith()
+repeat()
+padStart() padEnd()
 
-
+### 模板字符串
+$('#result').append(`
+  There are <b>${basket.count}</b> items
+   in your basket, <em>${basket.onSale}</em>
+  are on sale!
+`);
 
 
 
