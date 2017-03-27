@@ -69,11 +69,11 @@ repeat()
 padStart() padEnd()
 
 ### 模板字符串
-$('#result').append(/`
+$('#result').append(`
   There are <b>${basket.count}</b> items
    in your basket, <em>${basket.onSale}</em>
   are on sale!
-/`);
+`);
 
 
 
