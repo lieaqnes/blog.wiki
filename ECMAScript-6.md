@@ -75,5 +75,45 @@ $('#result').append(`
   are on sale!
 `);
 
+## 数值的扩展
 
+// ES5的写法
+parseInt('12.34') // 12
+parseFloat('123.45#') // 123.45
 
+// ES6的写法
+Number.parseInt('12.34') // 12
+Number.parseFloat('123.45#') // 123.45
+
+5.551115123125783e-17 < Number.EPSILON
+ES6引入了Number.MAX_SAFE_INTEGER和Number.MIN_SAFE_INTEGER这两个常量，用来表示这个范围的上下限。
+Number.isSafeInteger()则是用来判断一个整数是否落在这个范围之内。
+
+Math.trunc方法用于去除一个数的小数部分，返回整数部分。
+
+Math.sign方法用来判断一个数到底是正数、负数、还是零。
+
+Math.cbrt方法用于计算一个数的立方根。
+
+Math.imul方法返回两个数以32位带符号整数形式相乘的结果，返回的也是一个32位的带符号整数。
+
+Math.expm1(x)返回ex - 1，即Math.exp(x) - 1。
+
+Math.log1p(x)方法返回1 + x的自然对数，即Math.log(1 + x)。如果x小于-1，返回NaN。
+
+Math.log10(x)返回以10为底的x的对数。如果x小于0，则返回NaN。
+
+### ES6新增了6个三角函数方法。
+
+Math.sinh(x) 返回x的双曲正弦（hyperbolic sine）
+Math.cosh(x) 返回x的双曲余弦（hyperbolic cosine）
+Math.tanh(x) 返回x的双曲正切（hyperbolic tangent）
+Math.asinh(x) 返回x的反双曲正弦（inverse hyperbolic sine）
+Math.acosh(x) 返回x的反双曲余弦（inverse hyperbolic cosine）
+Math.atanh(x) 返回x的反双曲正切（inverse hyperbolic tangent）
+
+### ES2016 新增了一个指数运算符（**）。
+
+2 ** 2 // 4 => 2*2 
+
+指数运算符与Math.pow的实现不相同，对于特别大的运算结果，两者会有细微的差异。
