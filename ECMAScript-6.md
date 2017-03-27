@@ -30,6 +30,39 @@ const只读变量，必须初始化。一旦声明不会改变。
 
 let命令、const命令、class命令声明的全局变量，不属于顶层对象的属性。
 
+## 解构
+let [a, b, c] = [1, 2, 3];
+
+let [a, [b], d] = [1, [2, 3], 4];
+a // 1
+b // 2
+d // 4
+
+let obj = { first: 'hello', last: 'world' };
+let { first: f, last: l } = obj;
+f // 'hello'
+l // 'world'
+
+let {foo} = {bar: 'baz'};
+foo // undefined
+
+const [a, b, c, d, e] = 'hello';
+a // "h"
+b // "e"
+c // "l"
+d // "l"
+e // "o"
+
+let {length : len} = 'hello';
+len // 5
+
+function add([x, y]){
+  return x + y;
+}
+
+add([1, 2]); // 3
+
+## 字符串的扩展
 
 
 
