@@ -117,3 +117,58 @@ Math.atanh(x) 返回x的反双曲正切（inverse hyperbolic tangent）
 2 ** 2 // 4 => 2*2 
 
 指数运算符与Math.pow的实现不相同，对于特别大的运算结果，两者会有细微的差异。
+
+## 数组的扩展
+Array.of方法用于将一组值，转换为数组。
+[1, 2, 3, 4, 5].copyWithin(0, 3)
+
+数组实例的find()和findIndex()
+
+['a', 'b', 'c'].fill(7, 1, 2)
+// ['a', 7, 'c']
+
+数组实例的entries()，keys()和values()
+
+Array.prototype.includes方法返回一个布尔值，表示某个数组是否包含给定的值，与字符串的includes方法类似。
+
+## 函数的扩展
+### 默认值
+function Point(x = 0, y = 0) {
+  this.x = x;
+  this.y = y;
+}
+
+var p = new Point();
+p // { x: 0, y: 0 }
+
+function foo(x = 5, y = 6) {
+  console.log(x, y);
+}
+
+foo(undefined, null)
+// 5 null
+
+指定了默认值以后，函数的length属性，将返回没有指定默认值的参数个数。也就是说，指定了默认值后，length属性将失真。
+
+如果设置了默认值的参数不是尾参数，那么length属性也不再计入后面的参数了。
+
+(function (a = 0, b, c) {}).length // 0
+(function (a, b = 1, c) {}).length // 1
+
+ES6 引入 rest 参数（形式为“...变量名”），用于获取函数的多余参数，这样就不需要使用arguments对象了。
+
+扩展运算符（spread）是三个点（...）。它好比 rest 参数的逆运算，将一个数组转为用逗号分隔的参数序列。
+
+箭头函数有几个使用注意点。
+
+（1）函数体内的this对象，就是定义时所在的对象，而不是使用时所在的对象。
+
+（2）不可以当作构造函数，也就是说，不可以使用new命令，否则会抛出一个错误。
+
+（3）不可以使用arguments对象，该对象在函数体内不存在。如果要用，可以用Rest参数代替。
+
+（4）不可以使用yield命令，因此箭头函数不能用作Generator函数。
+
+函数绑定运算符是并排的两个双冒号（::），双冒号左边是一个对象，右边是一个函数。该运算符会自动将左边的对象，作为上下文环境（即this对象），绑定到右边的函数上面。
+
+### 尾调用优化
