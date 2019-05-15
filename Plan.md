@@ -1,1 +1,0 @@
-* 2019-06 Python and ML Basic
