@@ -12,3 +12,5 @@ Hello world.
 ### Learn & Think
 
 ## Others
+[ajaxPrefilter, options.headers, beforesend in backonejs save and fetch](https://github.com/lieaqnes/blog/wiki/ajaxPrefilter,-options.headers,-beforesend-in-backonejs-save-and-fetch)
+[float inline block block influence for width](https://github.com/lieaqnes/blog/wiki/float-inline-block-block-influence-for-width)
