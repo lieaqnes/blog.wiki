@@ -1,12 +1,14 @@
 Hello world.
 
-# Learning Plan
+## Learning Plan
 
-# Angular Related
-## Article Translation
-## Learn & Think
+## Angular Related
+### Article Translation
+### Learn & Think
 
-# Python Related
-## Basic
-## ML
-## Learn & Think
+## Python Related
+### Basic
+### ML
+### Learn & Think
+
+## Others
