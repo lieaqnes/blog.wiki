@@ -27,4 +27,4 @@
 ![现代web应用举例](https://cdn-images-1.medium.com/max/1600/1*ZbBBKiBXGqVBYWwzbmZzNw.png)
 
 我们可以把我们的应用横向或者纵向或者划分。当我们纵向划分，我们把软件根据功能划分；当我们横向划分，我们是按照软件层级组织。在我们的应用中，我们可以把软件代码细分为下面的水平层，或者叫系统关注点
-[水平分层](https://gist.githubusercontent.com/LayZeeDK/e8a312917af9810637dd1330a7ee768c/raw/f778b504fba0aed4177fa4e53fa1aa789a641080/web-application-horizontal-layers.csv)
+[水平分层](https://gist.github.com/LayZeeDK/e8a312917af9810637dd1330a7ee768c#file-web-application-horizontal-layers-csv)
