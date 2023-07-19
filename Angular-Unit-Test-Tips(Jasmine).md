@@ -1,7 +1,7 @@
 1. Prevent window.open to open a new tab
 
-`spyOn(window, 'open');`
+`spyOn(window, 'open');
 
-`component.download();`
+component.download();
 
-`expect(window.open).toHaveBeenCalled();`
+expect(window.open).toHaveBeenCalled();`
