@@ -2,8 +2,6 @@
 
 ```
     spyOn(window, 'open');
-
     component.download();
-
     expect(window.open).toHaveBeenCalled();
 ```
